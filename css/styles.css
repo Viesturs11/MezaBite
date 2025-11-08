@@ -1,0 +1,76 @@
+/*stili visam proj */
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+/*nav joslai*/
+nav ul {
+    display: flex;
+    justify-content: right;
+    list-style-type: none;
+    background-color: #333333;
+    padding: 10px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+/*hero*/
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #e0f7fa;
+}
+
+.hero img {
+    max-width: 100%;
+    height: auto;
+}
+
+.hero button {
+    background-color: #00796b;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero button:hover {
+background-color: #004d40;
+}
+
+/*tris kolloni sekcija*/
+.features {
+display: flex;
+justify-content: space-around;
+padding: 30px;
+}
+
+.features div {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 30;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0,1);
+}
+
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 15px;
+}
